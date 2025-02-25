@@ -1,4 +1,3 @@
-# How to Install AskPlex
 You will need to comply with the prerequisites below before creating the skill.
 
 ## Prerequisites
